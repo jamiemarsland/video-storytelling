@@ -19,6 +19,10 @@ Answer these in one line each. If you can't, the video isn't ready to write.
 6. **The clock.** A deadline or countdown the viewer can watch (an expiry date, a launch, a bill).
 7. **The payoff.** Return to the opening image or question, now understood. Then deliver anything the title promised.
 
+### Then test the joins
+
+Write the story as five to ten beats, one line each. Between every pair, write the word that really joins them. It should be **but** (something got in the way) or **therefore** (this happened because of it). If it's **and then**, cut the beat, move it, or show what caused it. Never invent a problem to earn a "but". Show the joining words with every outline. Method and example: [references/but-therefore.md](references/but-therefore.md).
+
 ## Pass 2 · Shape the script
 
 Use this five-part arc. Rough share of runtime in brackets.
@@ -60,6 +64,7 @@ Script rules:
 ## Story check (run before rendering)
 
 - [ ] Within the first 15 seconds, is there a question the viewer wants answered?
+- [ ] Does every beat join the next with "but" or "therefore", never "and then"?
 - [ ] Is there a person, and are they named on screen every time they reappear?
 - [ ] Is something planted early and paid off later, out loud?
 - [ ] Is there a visible clock or deadline in the turn?
@@ -72,5 +77,6 @@ Script rules:
 
 ## Reference
 
+- [references/but-therefore.md](references/but-therefore.md): the test for joining beats, with an example.
 - [references/script-template.md](references/script-template.md): a fill-in beat sheet in the shape above.
 - [references/pipeline.md](references/pipeline.md): one working pipeline (HyperFrames + ElevenLabs v3 + composed score) with the per-scene voice and word-timed captions technique.

@@ -6,6 +6,7 @@ Turns narrated explainer, history and tutorial videos from "a slideshow with a v
 
 - **Skill `video-storytelling`** — four passes: find the story (question, person, stakes, plant, turn, clock, payoff), shape the script (five-part arc, bridges, silences), edit (several cuts per line, real thing → abstraction, name your people, word-timed captions), and voice and music (voice the scene not the sentence, a score that follows the story). Ends with a pre-render story check.
 - **`/story-beats <topic>`** — builds a beat sheet for a new video.
+- **`/story-joins <script or topic>`**: tests how the beats join up. Every join should be "but" or "therefore", never "and then", a rule from *South Park*'s Trey Parker and Matt Stone.
 - **`/story-check <script>`** — reviews an existing script against the checklist and writes specific fixes.
 - **`references/pipeline.md`** — one working pipeline (HyperFrames + ElevenLabs v3 per-scene takes + composed score). This is optional; the storytelling works with any editor.
 
