@@ -12,4 +12,4 @@ Load the `video-storytelling` skill, then read the script, shot list or beat she
 4. Find each jump in time or place that has no bridge line, and write one.
 5. End with the three changes that would do the most for tension, in order.
 
-Don't rewrite the whole script unless asked. Keep the author's voice: short, plain sentences.
+Don't rewrite the whole script unless asked. Keep the author's voice. If there are transcripts of them talking, match those; otherwise use plain, spoken sentences.

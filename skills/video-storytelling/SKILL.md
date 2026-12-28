@@ -1,6 +1,6 @@
 ---
 name: video-storytelling
-description: Turn a short explainer or history video from "a slideshow with narration" into a story with tension, a turn and a payoff. Use when writing or restructuring a script for a YouTube explainer, history featurette, product story or tutorial intro, when someone says a video "flows like a PowerPoint", "lacks tension", "feels like an AI video" or "the voice sounds unnatural", or when planning shots, pacing, captions, voice and music for a narrated video.
+description: Turn a short explainer or history video from "a slideshow with narration" into a story with tension, a turn and a payoff. Use when writing or restructuring a script for a YouTube explainer, history featurette, product story or tutorial intro, when someone says a video "flows like a PowerPoint", "lacks tension", "feels like an AI video" or "the voice sounds unnatural", when a script "doesn't sound like me" or needs a stronger hook, or when planning shots, pacing, captions, voice and music for a narrated video.
 ---
 
 # Video storytelling
@@ -35,8 +35,12 @@ Use this five-part arc. Rough share of runtime in brackets.
 | **Turn** (25%) | The plant comes back; tension | "But remember those three letters?" Music changes, the clock appears, silences get longer |
 | **Payoff** (17%) | Resolution, callback, promise kept | The clock runs out, the person is OK, a callback to the cold open, then the title's promise |
 
+### Three layers: hook, story, voice
+
+A spoken script needs all three. **Hook:** the first one or two lines, short and sharp, opening a question. **Story:** beats joined by "but" or "therefore". **Voice:** everything after the hook, in the way the author really talks, taken from transcripts of them speaking. Be sharp for two lines, then let them talk. Method and example: [references/hook-story-voice.md](references/hook-story-voice.md).
+
 Script rules:
-- **Write for the ear.** Short sentences. One idea per line. Spell numbers the way they're said ("nineteen ninety-nine").
+- **Write for the ear.** One idea per line. Short sentences for a narrator; if the author is speaking, match how long theirs really run. Spell numbers the way they're said ("nineteen ninety-nine").
 - **Explain inside the story.** Explainers sit between story beats, never before the viewer cares. Use one physical metaphor (a box of crayons) and stick with it.
 - **Use bridges, not jumps.** Every change of time or place needs a line that pulls the viewer across ("But a GIF could only hold one still picture. For now."), plus a moment of picture (years flipping) before the next part.
 - **Earn the silence.** After the big beats ("Gone.", the bill, the reveal), write in a hold of 1–2 seconds.
@@ -64,6 +68,8 @@ Script rules:
 ## Story check (run before rendering)
 
 - [ ] Within the first 15 seconds, is there a question the viewer wants answered?
+- [ ] Is the hook one or two lines, true, and answered by the end?
+- [ ] After the hook, does it sound like the author talking, and have they read it aloud?
 - [ ] Does every beat join the next with "but" or "therefore", never "and then"?
 - [ ] Is there a person, and are they named on screen every time they reappear?
 - [ ] Is something planted early and paid off later, out loud?
@@ -78,5 +84,6 @@ Script rules:
 ## Reference
 
 - [references/but-therefore.md](references/but-therefore.md): the test for joining beats, with an example.
+- [references/hook-story-voice.md](references/hook-story-voice.md): how to combine a hook, a story and the author's real voice.
 - [references/script-template.md](references/script-template.md): a fill-in beat sheet in the shape above.
 - [references/pipeline.md](references/pipeline.md): one working pipeline (HyperFrames + ElevenLabs v3 + composed score) with the per-scene voice and word-timed captions technique.
