@@ -9,7 +9,9 @@ A narrated explainer feels like PowerPoint when **every sentence gets one pictur
 
 ## Pass 1 · Find the story (before writing a line)
 
-Answer these in one line each. If you can't, the video isn't ready to write.
+**First, the idea.** Say what the video is about in about four words, the way a viewer would say it to a friend. It must be true, specific and free of jargon. If you need an "and", you may have two videos. Then use it to cut: any beat that doesn't serve it goes. It's a planning tool, so it doesn't have to be said in the video.
+
+Then answer these in one line each. If you can't, the video isn't ready to write.
 
 1. **The question.** What does the viewer want to know by second 10? ("Why did people try to burn a file format?")
 2. **The person.** Whose life does this happen *to*? Use a real person if you have the rights and facts; otherwise an invented everyday character, said plainly to be invented ("This is Ruth. She isn't real, but millions like her were."). Never generate images of real people.
@@ -39,6 +41,17 @@ Use this five-part arc. Rough share of runtime in brackets.
 
 A spoken script needs all three. **Hook:** the first one or two lines, short and sharp, opening a question. **Story:** beats joined by "but" or "therefore". **Voice:** everything after the hook, in the way the author really talks, taken from transcripts of them speaking. Be sharp for two lines, then let them talk. Method and example: [references/hook-story-voice.md](references/hook-story-voice.md).
 
+### Getting them in, and keeping them
+
+- **Pick the feeling before the hook.** Awe, excitement, anger or worry hold people; calm and plain sadness don't. Turn a sad story towards something to do.
+- **Open a gap.** Start from what the viewer already knows, hold back the one thing they now want, and answer every question you open before the end.
+- **Start on the best moment**, and show what the title and thumbnail promised in the first seconds.
+- **Wake up the middle.** Plan a reveal, a twist or a new stake around halfway.
+- **Be exact and show it.** Real numbers, names and times, with the proof on screen beside the claim. Never make up precision.
+- **One sentence they could repeat.** Cut what isn't it.
+
+Also there: opening with the true opposite of what everyone says, admitting one small mistake, and the pattern for a "why" film (open on a loss, name the thing late, never explain how, end on the first line changed). All in [references/hooks-and-retention.md](references/hooks-and-retention.md).
+
 Script rules:
 - **Write for the ear.** One idea per line. Short sentences for a narrator; if the author is speaking, match how long theirs really run. Spell numbers the way they're said ("nineteen ninety-nine").
 - **Explain inside the story.** Explainers sit between story beats, never before the viewer cares. Use one physical metaphor (a box of crayons) and stick with it.
@@ -67,13 +80,18 @@ Script rules:
 
 ## Story check (run before rendering)
 
+- [ ] Can you say the idea in about four words, and does every beat serve it?
 - [ ] Within the first 15 seconds, is there a question the viewer wants answered?
 - [ ] Is the hook one or two lines, true, and answered by the end?
+- [ ] Is every question the film opens answered by the end?
+- [ ] Do the first seconds show what the title and thumbnail promised?
 - [ ] After the hook, does it sound like the author talking, and have they read it aloud?
 - [ ] Does every beat join the next with "but" or "therefore", never "and then"?
 - [ ] Is there a person, and are they named on screen every time they reappear?
 - [ ] Is something planted early and paid off later, out loud?
 - [ ] Is there a visible clock or deadline in the turn?
+- [ ] Is there a reveal, twist or new stake around the middle, so it doesn't sag?
+- [ ] Is every number, name and time exact, true and shown beside the claim?
 - [ ] Does every jump in time have a bridge line plus a beat of picture?
 - [ ] Do no more than two lines in a row follow the "one line, one picture" pattern?
 - [ ] Are there at least three deliberate silences?
@@ -85,5 +103,6 @@ Script rules:
 
 - [references/but-therefore.md](references/but-therefore.md): the test for joining beats, with an example.
 - [references/hook-story-voice.md](references/hook-story-voice.md): how to combine a hook, a story and the author's real voice.
+- [references/hooks-and-retention.md](references/hooks-and-retention.md): the feeling, the curiosity gap, the middle beat, proof, and the "why" film pattern.
 - [references/script-template.md](references/script-template.md): a fill-in beat sheet in the shape above.
 - [references/pipeline.md](references/pipeline.md): one working pipeline (HyperFrames + ElevenLabs v3 + composed score) with the per-scene voice and word-timed captions technique.

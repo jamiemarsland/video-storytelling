@@ -4,10 +4,13 @@ Fill this in before writing narration. Each beat lists: what is said · what is 
 
 ```
 TITLE:            (contains the subject's name and a promise, e.g. "...and the correct way to pronounce it")
+IDEA:             (what it's about in about four words, as a viewer would say it)
+FEELING:          (one word: awe, excitement, anger or worry)
 QUESTION:         (what the viewer wants answered by second 10)
 PERSON:           (name, age at each era, one look that stays the same: hair, glasses, a cardigan)
 PLANT:            (the small detail, and the exact line that names it)
 CLOCK:            (what counts down, from when to when)
+MIDDLE:           (the reveal, twist or new stake around halfway)
 TURN:             (the line where it goes wrong)
 PAYOFF:           (the callback line + the promise kept)
 
